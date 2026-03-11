@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Prachi Pawar 👋
 
-<!--
-**PrachiPawar15/PrachiPawar15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Clinical Bioinformatician working in cancer genomics and NGS-based analysis at Tata Memorial Hospital, Mumbai.
 
-Here are some ideas to get you started:
+## 🔬 Areas of Expertise
+- Targeted panel NGS analysis & variant interpretation
+- Somatic mutation and VUS annotation
+- Transcriptomics & differential expression analysis
+- ctDNA and liquid biopsy data analysis
+- Molecular subtyping and genomic profiling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧪 Tools & Technologies
+Python • R • Bash • Linux • HPC  
+NGS • WES • Transcriptomics • Metatranscriptomics 
+
+## 📊 Current Interests
+- Clinical cancer genomics
+- Reproducible NGS pipelines
+- Translational bioinformatics
+- Precision oncology
+
+## 📫 Contact
+📧 prachipawar1015@gmail.com  
+📍 Mumbai, India
